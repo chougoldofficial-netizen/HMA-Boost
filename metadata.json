@@ -1,0 +1,7 @@
+{
+  "name": "TikTok Viral Booster Pro",
+  "description": "A high-performance growth tool for TikTok creators to manage and boost their Followers, Likes, Views, Saves, and Shares with AI-powered engagement strategies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
